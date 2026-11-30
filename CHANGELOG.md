@@ -5,6 +5,10 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-PT/1.1.0/).
 
 ## [Por publicar]
 
+## [1.10.0] - 2026-11-30
+### Alterado
+- Bibliotecas e ferramentas da app atualizadas para as versões mais recentes. A app faz o mesmo de antes; alguns pormenores do aspeto (sombras e contornos) seguem o Material 3 atual.
+
 ## [1.9.3] - 2026-11-21
 ### Alterado
 - Nas Definições, «Acesso local» e «Acesso remoto» abrem cada um o seu ecrã; saíram «Mudar de servidor» e «Token de acesso».
